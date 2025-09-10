@@ -14,7 +14,6 @@
 ✨ Motto: *"Where stories meet data and creativity."*  
 
 ---
-
 ## ⏳ My Journey Timeline
 ```mermaid
 timeline
@@ -27,8 +26,6 @@ timeline
     2024 : 📊 Data Analytics Training (Python, SQL, Excel, Pandas, Matplotlib)
     2025 : 🌸 Building Cute & Creative Data Analyst Portfolio
 ````
-
----
 
 ## 📊 Skills (in pastel mood)
 
