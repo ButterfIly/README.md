@@ -20,7 +20,7 @@ timeline
     title Ruru's Path: From Stories to Data ✨
     2019-2022 : ✒️ Creative Writing (Comics, Wattpad)
     2023 : 🎭 Theatre & Storytelling (Actor, Writer, Illustrator)
-    2023 : 🌍 Cultural Storytelling (Rumah Budaya Kratonan Website Project)
+    2023 : 🌍 Tour Guide, Website & Library Coordinator (Rumah Budaya Kratonan Website Project)
     2023 : 💻 Virtual Internships (Data Science, Big Data, IT Projects)
     2025 : 📊 Data Analytics Training (Python, SQL, Excel, Pandas, Matplotlib)
     2025 : 📚 English Literature Graduate
