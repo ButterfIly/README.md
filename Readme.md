@@ -1,7 +1,7 @@
 
 
 
-<h1 align="center">🌸 Hi, I'm Butterfly 🌸</h1>
+<h1 align="center">🌸 Hi, I'm ButterfIly 🌸</h1>
 <p align="center">
   <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="200" alt="cute gif"/>
 </p>
